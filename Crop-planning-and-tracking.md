@@ -1,6 +1,6 @@
 ## These requests allow users to plan and track their gardening activities, including
-crop rotations, planting schedules, and harvest records, enabling data-driven decision
-making and resource optimization.
+##crop rotations, planting schedules, and harvest records, enabling data-driven decision
+## making and resource optimization.
 
 
 ***
