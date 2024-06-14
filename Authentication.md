@@ -14,7 +14,7 @@ Requires email and password in the request body.
 Endpoint for user signup.
 Calls the signup function from the auth controller to register new users.
 Requires user details like username, email, password, role, skills, interests, and materials in the request body.
-* DELETE /logout
+* POST /logout
 
 Endpoint for user logout.
 Calls the logout function from the auth controller to invalidate the user's token and log them out.
