@@ -13,5 +13,8 @@
 # Weather API for fethching weather
 
 * ### GET /waeather/?city={c}
+  This request enables users to retrieve current weather data for a specific city. By providing the city parameter in the query, users can specify the 
+  location for which they want to fetch weather information. The request utilizes the Weather API to access real-time weather data. Upon successful 
+  execution, the response includes details such as the city name, region, country, local time, temperature, humidity, and current weather conditions.
 
 ***
