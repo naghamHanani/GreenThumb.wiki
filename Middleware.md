@@ -1,4 +1,4 @@
-## This Node.js module (middleware.js) manages JSON Web Token (JWT) authentication .It ensures secure access to routes by verifying the validity of JWTs. Integrate this module into Express.js applications to enforce secure access control based on JWT authentication. By applying the authenticateJWT middleware to relevant routes, only authenticated users with valid JWTs can access protected resources.
+## This Node.js module (checkAuth.js) manages JSON Web Token (JWT) authentication .It ensures secure access to routes by verifying the validity of JWTs. Integrate this module into Express.js applications to enforce secure access control based on JWT authentication. By applying the authenticateJWT middleware to relevant routes, only authenticated users with valid JWTs can access protected resources.
 
 ***
 
