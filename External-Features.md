@@ -1,4 +1,4 @@
-# Trefle API for searching plant 
+# Trefle API for searching plants
 
 * ### GET /trefle/{:q} 
   This request allows the user to connect to the Trefle dataset and search for a plant using a general query added in the request parameter.
