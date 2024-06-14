@@ -3,7 +3,7 @@ This documentation provides an overview of the authentication and authorization 
 
 ***
 
-> Authentication Routes (auth.js)
+> Authentication Requests
 * POST /login
 
 Endpoint for user login.
