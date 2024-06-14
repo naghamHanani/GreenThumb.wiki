@@ -1,5 +1,5 @@
 # Welcome to the GreenThumb wiki!
-## **GreenThumb **is a platform designed to promote urban gardening, sustainable living, and community-driven food production. The platform serves as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices.
+## GreenThumb is a platform designed to promote urban gardening, sustainable living, and community-driven food production. The platform serves as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices.
 
 
 
