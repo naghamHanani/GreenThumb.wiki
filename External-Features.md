@@ -1,0 +1,17 @@
+# Trefle API for searching plant 
+
+* ### GET /trefle/{:q} 
+  This request allows the user to connect to the Trefle dataset and search for a plant using a general query added in the request parameter.
+  The user has to log in into the system but doesn't have to handle logging into the Trefle website.
+
+* ### GET /trefle/plants/{:id}
+  This request returns a certain plant from the Trefle plants by entering its id, the user has to add their authentication token to the header. This retuns 
+  information about the certain plant.
+
+  
+***
+
+
+
+
+
