@@ -10,8 +10,8 @@
 
   
 ***
+# Weather API for fethching weather
 
+* ### GET /waeather/?city={c}
 
-
-
-
+***
